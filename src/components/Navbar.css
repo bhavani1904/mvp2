@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+.navbar{
+    width:100%;
+    height:75px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    background:#081426;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+.logo-img{
+    height:60px;
+    cursor:pointer;
+}
+
+.nav-links{
+    display:flex;
+    gap:38px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#2F80FF;
+}
+
+.nav-links li:first-child a{
+    color:#2F80FF;
+    position:relative;
+}
+
+.nav-links li:first-child a::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:3px;
+    left:0;
+    bottom:-8px;
+    background:#2F80FF;
+    border-radius:20px;
+}
+
+.nav-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.login-btn{
+    padding:10px 22px;
+    background:transparent;
+    border:1px solid rgba(255,255,255,.3);
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:white;
+    color:#081426;
+}
+
+.enroll-btn{
+    padding:11px 24px;
+    border:none;
+    background:#2F80FF;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.enroll-btn:hover{
+    background:#1769E0;
+}
+
+@media(max-width:992px){
+
+.nav-links{
+display:none;
+}
+
+.navbar{
+padding:0 25px;
+}
+}

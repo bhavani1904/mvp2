@@ -1,0 +1,81 @@
+.about {
+    padding: 100px 80px;
+    background: #ffffff;
+}
+
+.about-header {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-header h2 {
+    font-size: 42px;
+    color: #081426;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.about-header p {
+    font-size: 17px;
+    color: #6b7280;
+    line-height: 1.8;
+}
+
+.about-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+    flex-wrap: wrap;
+}
+
+.about-card {
+    background: #ffffff;
+    width: 340px;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    border: 1px solid #edf2f7;
+}
+
+.about-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(47,128,255,0.15);
+}
+
+.about-icon {
+    font-size: 55px;
+    color: #2F80FF;
+    margin-bottom: 25px;
+}
+
+.about-card h3 {
+    font-size: 24px;
+    color: #081426;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    font-size: 16px;
+    color: #6b7280;
+    line-height: 1.7;
+}
+
+@media (max-width: 992px) {
+
+    .about {
+        padding: 80px 30px;
+    }
+
+    .about-header h2 {
+        font-size: 34px;
+    }
+
+    .about-card {
+        width: 100%;
+        max-width: 400px;
+    }
+}
