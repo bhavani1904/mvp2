@@ -46,8 +46,17 @@
 }
 
 @keyframes sparklePulse {
-  0%, 100% { transform: scale(1); opacity: 0.8; }
-  50% { transform: scale(1.2); opacity: 1; }
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
 }
 
 /* ==========================================================================
@@ -80,12 +89,10 @@
   left: -100%;
   width: 60%;
   height: 100%;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.35),
-    transparent
-  );
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.35),
+      transparent);
   transform: skewX(-20deg);
   pointer-events: none;
 }
@@ -95,8 +102,13 @@
 }
 
 @keyframes shimmerSweep {
-  0% { left: -100%; }
-  100% { left: 160%; }
+  0% {
+    left: -100%;
+  }
+
+  100% {
+    left: 160%;
+  }
 }
 
 /* ==========================================================================
@@ -291,12 +303,7 @@
   color: #334155;
 }
 
-.search-pill-shortcut {
-  display: flex;
-  align-items: center;
-  gap: 2px;
-  margin-left: 2px;
-}
+
 
 .key-text {
   background: #ffffff;
@@ -328,8 +335,13 @@
 }
 
 @keyframes modalBackdropFade {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
 }
 
 .search-modal-card {
@@ -350,6 +362,7 @@
     opacity: 0;
     transform: scale(0.96) translateY(-12px);
   }
+
   to {
     opacity: 1;
     transform: scale(1) translateY(0);
@@ -549,10 +562,25 @@
   flex-shrink: 0;
 }
 
-.result-icon-course { background: #ede9fe; color: #7c3aed; }
-.result-icon-live { background: #eff6ff; color: #2563eb; }
-.result-icon-instructor { background: #dcfce7; color: #16a34a; }
-.result-icon-certificate { background: #fef3c7; color: #d97706; }
+.result-icon-course {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.result-icon-live {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.result-icon-instructor {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.result-icon-certificate {
+  background: #fef3c7;
+  color: #d97706;
+}
 
 .result-info {
   display: flex;
@@ -605,15 +633,42 @@
   border-radius: 4px;
 }
 
-.badge-popular { background: #ecfdf5; color: #059669; }
-.badge-livenow { background: #eff6ff; color: #2563eb; animation: pulseLive 2s infinite; }
-.badge-toprated { background: #faf5ff; color: #7c3aed; }
-.badge-hot { background: #fff1f2; color: #e11d48; }
-.badge-accredited { background: #fef3c7; color: #b45309; }
+.badge-popular {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.badge-livenow {
+  background: #eff6ff;
+  color: #2563eb;
+  animation: pulseLive 2s infinite;
+}
+
+.badge-toprated {
+  background: #faf5ff;
+  color: #7c3aed;
+}
+
+.badge-hot {
+  background: #fff1f2;
+  color: #e11d48;
+}
+
+.badge-accredited {
+  background: #fef3c7;
+  color: #b45309;
+}
 
 @keyframes pulseLive {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.6; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.6;
+  }
 }
 
 .no-results-box {
@@ -724,7 +779,7 @@
   position: relative;
   width: 100%;
   background: linear-gradient(180deg, #f5f4fd 0%, #f1effe 65%, #ffffff 100%);
-  padding: 50px 0 20px 0;
+  padding: 16px 0 45px 0;
   overflow: hidden;
   border-bottom: 1px solid rgba(224, 231, 255, 0.5);
 }
@@ -985,37 +1040,80 @@
   justify-content: center;
 }
 
-.badge-icon-blue { background: #eff6ff; color: #2563eb; }
-.badge-icon-purple { background: #f5f3ff; color: #7c3aed; }
-.badge-icon-amber { background: #fffbeb; color: #d97706; }
-.badge-icon-indigo { background: #e0e7ff; color: #4338ca; }
+.badge-icon-blue {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.badge-icon-purple {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.badge-icon-amber {
+  background: #fffbeb;
+  color: #d97706;
+}
+
+.badge-icon-indigo {
+  background: #e0e7ff;
+  color: #4338ca;
+}
 
 @keyframes floatBadge1 {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-7px) rotate(0.5deg); }
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-7px) rotate(0.5deg);
+  }
 }
 
 @keyframes floatBadge2 {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-8px) rotate(-0.5deg); }
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-8px) rotate(-0.5deg);
+  }
 }
 
 @keyframes floatBadge3 {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-6px) rotate(0.5deg); }
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-6px) rotate(0.5deg);
+  }
 }
 
 @keyframes floatBadge4 {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-7px) rotate(-0.5deg); }
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-7px) rotate(-0.5deg);
+  }
 }
 
 /* ==========================================================================
    3. STATISTICS SECTION (RAPID COUNTER ON CURSOR HOVER)
    ========================================================================== */
 .stats-container {
-  max-width: 1240px;
-  margin: 10px auto 50px auto;
+  max-width: 1440px;
+  margin: -36px auto 50px auto;
   padding: 0 24px;
   position: relative;
   z-index: 10;
@@ -1068,10 +1166,25 @@
   transform: scale(1.1) rotate(4deg);
 }
 
-.stat-icon-purple { background: #ede9fe; color: #6366f1; }
-.stat-icon-green { background: #dcfce7; color: #16a34a; }
-.stat-icon-orange { background: #ffedd5; color: #ea580c; }
-.stat-icon-blue { background: #dbeafe; color: #2563eb; }
+.stat-icon-purple {
+  background: #ede9fe;
+  color: #6366f1;
+}
+
+.stat-icon-green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.stat-icon-orange {
+  background: #ffedd5;
+  color: #ea580c;
+}
+
+.stat-icon-blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
 
 .stat-text {
   display: flex;
@@ -1267,10 +1380,25 @@
   transform: scale(1.1);
 }
 
-.value-icon-purple { background: #f3f0ff; color: #7c3aed; }
-.value-icon-green { background: #ecfdf5; color: #10b981; }
-.value-icon-amber { background: #fffbeb; color: #f59e0b; }
-.value-icon-blue { background: #eff6ff; color: #3b82f6; }
+.value-icon-purple {
+  background: #f3f0ff;
+  color: #7c3aed;
+}
+
+.value-icon-green {
+  background: #ecfdf5;
+  color: #10b981;
+}
+
+.value-icon-amber {
+  background: #fffbeb;
+  color: #f59e0b;
+}
+
+.value-icon-blue {
+  background: #eff6ff;
+  color: #3b82f6;
+}
 
 .value-title {
   font-size: 14.5px;
@@ -1289,7 +1417,7 @@
    5. STORY SECTION (TIMELINE & TRANSPARENT LAMP VISUAL)
    ========================================================================== */
 .story-section {
-  max-width: 1240px;
+  max-width: 1440px;
   margin: 0 auto 60px auto;
   padding: 0 24px;
 }
@@ -1459,7 +1587,7 @@
    6. BOTTOM CTA BANNER
    ========================================================================== */
 .cta-section {
-  max-width: 1240px;
+  max-width: 1440px;
   margin: 0 auto 50px auto;
   padding: 0 24px;
 }
@@ -1771,22 +1899,70 @@
   }
 
   .hero-visual-wrapper {
-    min-height: 300px;
-    transform: scale(0.92);
+    min-height: 320px;
+    padding: 16px 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero-mockup-stage {
+    max-width: 360px;
+    width: 100%;
+    position: relative;
+    padding: 14px 0;
+  }
+
+  .laptop-image-container {
+    max-width: 290px;
+    margin: 0 auto;
   }
 
   .floating-badge {
-    padding: 6px 10px;
+    padding: 5px 9px;
+    gap: 6px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
   }
 
   .floating-badge span {
     font-size: 11px;
+    font-weight: 600;
   }
 
-  .badge-live { top: 10px; left: -10px; }
-  .badge-instructors { bottom: 70px; left: -10px; }
-  .badge-certificates { top: 30px; right: -10px; }
-  .badge-flexible { bottom: 85px; right: -10px; }
+  .badge-icon-box {
+    width: 22px;
+    height: 22px;
+    border-radius: 5px;
+  }
+
+  .badge-icon-box svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  /* Clear separation of all 4 badges at the 4 outer corners */
+  .badge-live {
+    top: -6px;
+    left: 0;
+  }
+
+  .badge-certificates {
+    top: -6px;
+    right: 0;
+  }
+
+  .badge-instructors {
+    bottom: -6px;
+    left: 0;
+    top: auto;
+  }
+
+  .badge-flexible {
+    bottom: -6px;
+    right: 0;
+    top: auto;
+  }
 
   .stats-card {
     grid-template-columns: 1fr;
@@ -1865,5 +2041,55 @@
 
   .search-modal-results {
     max-height: 260px;
+  }
+}
+
+/* Small Mobile Screens (max-width: 480px) */
+@media (max-width: 480px) {
+  .hero-mockup-stage {
+    max-width: 320px;
+  }
+
+  .laptop-image-container {
+    max-width: 250px;
+  }
+
+  .floating-badge {
+    padding: 4px 8px;
+    gap: 5px;
+  }
+
+  .floating-badge span {
+    font-size: 10px;
+  }
+
+  .badge-icon-box {
+    width: 20px;
+    height: 20px;
+  }
+
+  .badge-icon-box svg {
+    width: 11px;
+    height: 11px;
+  }
+
+  .badge-live {
+    top: -8px;
+    left: -2px;
+  }
+
+  .badge-certificates {
+    top: -8px;
+    right: -2px;
+  }
+
+  .badge-instructors {
+    bottom: -8px;
+    left: -2px;
+  }
+
+  .badge-flexible {
+    bottom: -8px;
+    right: -2px;
   }
 }
